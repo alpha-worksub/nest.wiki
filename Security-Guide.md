@@ -42,11 +42,4 @@
 - Maintain an incident response plan outlining steps to detect, contain, and recover from security breaches.
 - Keep backups and logs to help with forensics.
 
-## Common Security Pitfalls
-- **Hardcoding secrets** in the repository (e.g., API keys, database credentials).
-- **Insufficient input validation**, allowing injection attacks or storing untrusted data directly.
-- **Exposing detailed error messages or stack traces** to users, which can reveal implementation details.
-- **Misconfigured CORS** or overly broad access control, allowing cross‑origin requests from any domain.
-- **Using outdated dependencies** or unpatched packages with known vulnerabilities.
-- **Lack of rate limiting** and brute‑force protection on authentication endpoints.
-- **Not encrypting sensitive data** (passwords, tokens) at rest or in transit.
+
