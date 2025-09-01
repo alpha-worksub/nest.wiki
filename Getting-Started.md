@@ -20,6 +20,13 @@ yarn -v
 
 ---
 
+## Quick Start
+1. Install CLI: `npm i -g @nestjs/cli`
+2. Create app: `nest new <project-name>`
+3. Run dev: `npm run start:dev`
+
+---
+
 ## 1) Installation
 
 ### Option A — Create a fresh project (NestJS CLI)
